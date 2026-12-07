@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="#F4F6FA">
+
+    <WebView android:id="@+id/web"
+        android:layout_width="match_parent" android:layout_height="match_parent" />
+
+    <ProgressBar android:id="@+id/progress"
+        style="?android:attr/progressBarStyleHorizontal"
+        android:layout_width="match_parent" android:layout_height="4dp"
+        android:max="100" android:progressTint="#D98600" />
+
+    <LinearLayout android:id="@+id/offline"
+        android:layout_width="match_parent" android:layout_height="match_parent"
+        android:orientation="vertical" android:gravity="center" android:padding="32dp"
+        android:visibility="gone" android:background="#FFFFFF">
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="No internet connection" android:textSize="20sp"
+            android:textColor="#0C4D8B" android:textStyle="bold" />
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_marginTop="8dp" android:gravity="center"
+            android:text="Please check your connection and try again."
+            android:textColor="#5F6B7A" />
+        <Button android:id="@+id/retry"
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_marginTop="20dp" android:text="Try again"
+            android:backgroundTint="#D98600" android:textColor="#FFFFFF" />
+    </LinearLayout>
+</FrameLayout>

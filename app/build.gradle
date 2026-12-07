@@ -1,0 +1,40 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'in.christuniversity.online.request'
+    compileSdk 34
+
+    defaultConfig {
+        applicationId 'in.christuniversity.online.request'
+        minSdk 24
+        targetSdk 34
+        versionCode 1
+        versionName '1.0'
+    }
+
+    signingConfigs {
+        app {
+            storeFile rootProject.file('signing/app.keystore')
+            storePassword 'cuonline123'
+            keyAlias 'cuonline'
+            keyPassword 'cuonline123'
+        }
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            signingConfig signingConfigs.app
+        }
+        debug {
+            signingConfig signingConfigs.app
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+}
